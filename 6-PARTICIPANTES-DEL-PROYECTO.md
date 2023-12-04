@@ -1,4 +1,3 @@
-
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -10,23 +9,23 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Generator content="Microsoft Word 15">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
-href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
-  <o:RelyOnVML/>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
 </xml><![endif]-->
 <link rel=themeData
-href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
+href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
-href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
+href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
   <w:TrackMoves/>
   <w:TrackFormatting/>
+  <w:DoNotShowComments/>
   <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
   <w:ValidateAgainstSchemas/>
@@ -64,7 +63,7 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 </xml><![endif]--><!--[if gte mso 9]><xml>
  <w:LatentStyles DefLockedState="false" DefUnhideWhenUsed="false"
   DefSemiHidden="false" DefQFormat="false" DefPriority="99"
-  LatentStyleCount="375">
+  LatentStyleCount="376">
   <w:LsdException Locked="false" Priority="0" QFormat="true" Name="Normal"/>
   <w:LsdException Locked="false" Priority="9" QFormat="true" Name="heading 1"/>
   <w:LsdException Locked="false" Priority="9" SemiHidden="true"
@@ -131,7 +130,7 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="footer"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="index heading"/>
-  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
+  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="caption"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="table of figures"/>
@@ -637,9 +636,11 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="Hashtag"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="Unresolved Mention"/>
+  <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
+   Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -649,24 +650,65 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
 	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:-536858881 -1073732485 9 0 511 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-parent:"";
-	margin:0cm;
-	margin-bottom:.0001pt;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:107%;
 	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Times New Roman",serif;
-	mso-fareast-font-family:"Times New Roman";
-	mso-fareast-language:ES;}
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:#0563C1;
+	mso-themecolor:hyperlink;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-noshow:yes;
+	mso-style-priority:99;
+	color:#954F72;
+	mso-themecolor:followedhyperlink;
+	text-decoration:underline;
+	text-underline:single;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
-	font-size:10.0pt;
-	mso-ansi-font-size:10.0pt;
-	mso-bidi-font-size:10.0pt;}
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+.MsoPapDefault
+	{mso-style-type:export-only;
+	margin-bottom:8.0pt;
+	line-height:107%;}
 @page WordSection1
 	{size:612.0pt 792.0pt;
 	margin:70.85pt 3.0cm 70.85pt 3.0cm;
@@ -676,9 +718,9 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabla normal";
@@ -688,119 +730,64 @@ div.WordSection1
 	mso-style-priority:99;
 	mso-style-parent:"";
 	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
-	mso-para-margin:0cm;
-	mso-para-margin-bottom:.0001pt;
+	mso-para-margin-top:0cm;
+	mso-para-margin-right:0cm;
+	mso-para-margin-bottom:8.0pt;
+	mso-para-margin-left:0cm;
+	line-height:107%;
 	mso-pagination:widow-orphan;
-	font-size:10.0pt;
-	font-family:"Times New Roman",serif;}
-table.MsoTable15Grid4Accent6
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-tstyle-rowband-size:1;
-	mso-tstyle-colband-size:1;
-	mso-style-priority:49;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
+table.MsoTableGrid
+	{mso-style-name:"Tabla con cuadrícula";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:39;
 	mso-style-unhide:no;
-	border:solid #FABF8F 1.0pt;
-	mso-border-themecolor:accent6;
-	mso-border-themetint:153;
-	mso-border-alt:solid #FABF8F .5pt;
-	mso-border-themecolor:accent6;
-	mso-border-themetint:153;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
 	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
-	mso-border-insideh:.5pt solid #FABF8F;
-	mso-border-insideh-themecolor:accent6;
-	mso-border-insideh-themetint:153;
-	mso-border-insidev:.5pt solid #FABF8F;
-	mso-border-insidev-themecolor:accent6;
-	mso-border-insidev-themetint:153;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
 	mso-para-margin:0cm;
-	mso-para-margin-bottom:.0001pt;
 	mso-pagination:widow-orphan;
-	font-size:10.0pt;
-	font-family:"Times New Roman",serif;}
-table.MsoTable15Grid4Accent6FirstRow
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-table-condition:first-row;
-	mso-style-priority:49;
-	mso-style-unhide:no;
-	mso-tstyle-shading:#F79646;
-	mso-tstyle-shading-themecolor:accent6;
-	mso-tstyle-border-top:.5pt solid #F79646;
-	mso-tstyle-border-top-themecolor:accent6;
-	mso-tstyle-border-left:.5pt solid #F79646;
-	mso-tstyle-border-left-themecolor:accent6;
-	mso-tstyle-border-bottom:.5pt solid #F79646;
-	mso-tstyle-border-bottom-themecolor:accent6;
-	mso-tstyle-border-right:.5pt solid #F79646;
-	mso-tstyle-border-right-themecolor:accent6;
-	mso-tstyle-border-insideh:cell-none;
-	mso-tstyle-border-insidev:cell-none;
-	color:white;
-	mso-themecolor:background1;
-	mso-ansi-font-weight:bold;
-	mso-bidi-font-weight:bold;}
-table.MsoTable15Grid4Accent6LastRow
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-table-condition:last-row;
-	mso-style-priority:49;
-	mso-style-unhide:no;
-	mso-tstyle-border-top:1.5pt double #F79646;
-	mso-tstyle-border-top-themecolor:accent6;
-	mso-ansi-font-weight:bold;
-	mso-bidi-font-weight:bold;}
-table.MsoTable15Grid4Accent6FirstCol
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-table-condition:first-column;
-	mso-style-priority:49;
-	mso-style-unhide:no;
-	mso-ansi-font-weight:bold;
-	mso-bidi-font-weight:bold;}
-table.MsoTable15Grid4Accent6LastCol
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-table-condition:last-column;
-	mso-style-priority:49;
-	mso-style-unhide:no;
-	mso-ansi-font-weight:bold;
-	mso-bidi-font-weight:bold;}
-table.MsoTable15Grid4Accent6OddColumn
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-table-condition:odd-column;
-	mso-style-priority:49;
-	mso-style-unhide:no;
-	mso-tstyle-shading:#FDE9D9;
-	mso-tstyle-shading-themecolor:accent6;
-	mso-tstyle-shading-themetint:51;}
-table.MsoTable15Grid4Accent6OddRow
-	{mso-style-name:"Tabla con cuadrícula 4 - Énfasis 6";
-	mso-table-condition:odd-row;
-	mso-style-priority:49;
-	mso-style-unhide:no;
-	mso-tstyle-shading:#FDE9D9;
-	mso-tstyle-shading-themecolor:accent6;
-	mso-tstyle-shading-themetint:51;}
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
 </style>
 <![endif]-->
 </head>
 
-<body lang=ES-MX style='tab-interval:35.4pt'>
+<body lang=ES-MX link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt;
+word-wrap:break-word'>
 <!--StartFragment-->
 
-<div align=center>
 
 
- 
---
-Judith Reyna   Cruz Santiago
-María José López   Leyva
-Magaly   Nicolas Sánchez
-Abigail   Coronel Santiago
+Participantes | Rol
+-- | --
+@JudithReynaCS | Líder de equipo
+@MariaJose-10 | Programador
+@magaly1311 | Diseñadora
+@abicoronel | Tester
 
 
-
-</div>
 
 <!--EndFragment-->
 </body>
 
 </html>
-
-Tabla 1 Participantes en el Proyecto
+Tabla 1 Participantes del proyecto
