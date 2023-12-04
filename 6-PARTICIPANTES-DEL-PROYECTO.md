@@ -131,7 +131,7 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="footer"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="index heading"/>
-  <w:LsdException Locked="false" Priority="35" SemiHidden="true"
+  <w:LsdException Locked="false" Priority="0" SemiHidden="true"
    UnhideWhenUsed="true" QFormat="true" Name="caption"/>
   <w:LsdException Locked="false" SemiHidden="true" UnhideWhenUsed="true"
    Name="table of figures"/>
@@ -649,6 +649,13 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
 	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+@font-face
+	{font-family:Cambria;
+	panose-1:2 4 5 3 5 4 6 3 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:roman;
+	mso-font-pitch:variable;
+	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
@@ -661,6 +668,21 @@ href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-language:ES;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{mso-style-qformat:yes;
+	mso-style-next:Normal;
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:10.0pt;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:9.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	color:#1F497D;
+	mso-themecolor:text2;
+	mso-fareast-language:ES;
+	font-style:italic;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -797,6 +819,33 @@ Abigail   Coronel Santiago
 
 
 </div>
+
+<p class=MsoCaption align=center style='text-align:center'><a
+name="_Toc152584363">Tabla </a><!--[if supportFields]><span style='mso-bookmark:
+_Toc152584363'></span><span style='mso-element:field-begin'></span><span
+style='mso-bookmark:_Toc152584363'><span style='mso-no-proof:yes'><span
+style='mso-spacerun:yes'> </span>SEQ Tabla \* ARABIC <span style='mso-element:
+field-separator'></span></span></span><![endif]--><span style='mso-bookmark:
+_Toc152584363'><span style='mso-no-proof:yes'>1</span></span><!--[if supportFields]><span
+style='mso-bookmark:_Toc152584363'></span><span style='mso-element:field-end'></span><![endif]--><span
+style='mso-bookmark:_Toc152584363'> Participantes en el Proyecto</span><span
+style='mso-bookmark:_Toc152584363'></span><b style='mso-bidi-font-weight:normal'><span
+style='font-size:18.0pt;font-family:"Cambria",serif;mso-ascii-theme-font:major-latin;
+mso-fareast-font-family:"Times New Roman";mso-fareast-theme-font:major-fareast;
+mso-hansi-theme-font:major-latin;mso-bidi-font-family:"Times New Roman";
+mso-bidi-theme-font:major-bidi;letter-spacing:-.5pt;mso-font-kerning:14.0pt'><o:p></o:p></span></b></p>
+
+<b style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;
+font-family:"Arial",sans-serif;mso-fareast-font-family:"Times New Roman";
+color:black;mso-themecolor:text1;mso-ansi-language:ES-MX;mso-fareast-language:
+ES;mso-bidi-language:AR-SA'><br clear=all style='mso-special-character:line-break;
+page-break-before:always'>
+</span></b>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
+style='mso-bidi-font-size:11.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
+"Times New Roman";mso-fareast-theme-font:minor-fareast;color:black;mso-themecolor:
+text1;letter-spacing:.75pt'><o:p>&nbsp;</o:p></span></b></p>
 
 <!--EndFragment-->
 </body>
