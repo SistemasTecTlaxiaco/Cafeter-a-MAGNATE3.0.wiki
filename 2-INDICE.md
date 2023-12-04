@@ -9,7 +9,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 15">
-<meta name=Originator content="Microsoft Word 15">
+
 <link rel=File-List
 href="file:///C:/Users/servidor/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <link rel=Edit-Time-Data
